@@ -1,0 +1,79 @@
+<html>
+<head>
+    <title>Keenan & Galeno</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="top-banner">
+    <span id="top-banner-text">
+      Complimentary Shipping on orders above $300
+    </span>
+  </div>
+ 
+  <header class="navbar">
+    <nav class="nav-links">
+      <a id="menu-btn" class="nav-item" href="home.html">HOME</a>
+      <a id="about-btn" class="nav-item" href="aboutus.html">ABOUT US</a>
+      <a id="register-btn" class="nav-item" href="register.html">REGISTER</a>
+      <a id="search-btn" class="nav-item" href="search.html">
+        <img src="images/search-icon.png" alt="Search" class="search-icon">
+      </a>
+    </nav>
+  </header>
+
+  <div class="page-wrapper">
+    <main class="content">
+      <h1 class="editorial-heading">
+        Access the <em>private archives</em> and upcoming lookbook drops.
+      </h1>
+
+      <p class="sub-narrative">
+        Create an account to receive priority entry to new archival releases, manage your acquisitions, and save pieces directly from our editorial presentations.
+      </p>
+
+      <form class="signup-form" action="#" method="POST">
+        
+        <!-- FIRST & LAST NAME -->
+        <div class="form-row">
+          <div class="form-group">
+            <label class="input-label" for="firstname">First Name</label>
+            <input type="text" id="firstname" name="firstname" class="text-input" required />
+          </div>
+
+          <div class="form-group">
+            <label class="input-label" for="lastname">Last Name</label>
+            <input type="text" id="lastname" name="lastname" class="text-input" required />
+          </div>
+        </div>
+
+        <!-- EMAIL ADDRESS -->
+        <div class="form-group">
+          <label class="input-label" for="email">Email Address</label>
+          <input type="email" id="email" name="email" class="text-input" required />
+        </div>
+
+        <!-- PASSWORD -->
+        <div class="form-group">
+          <label class="input-label" for="password">Password</label>
+          <input type="password" id="password" name="password" class="text-input" required />
+        </div>
+
+        <!-- PERMISSION CHECKBOX -->
+        <div class="checkbox-group">
+          <input type="checkbox" id="newsletter" name="newsletter" class="custom-checkbox" checked />
+          <label for="newsletter" class="checkbox-label">
+            Subscribe to <em>The Archive Note</em>—curated dispatches, private lookbook invites, and early piece reservations. Unsubscribe at any time.
+          </label>
+        </div>
+
+        <!-- SUBMIT BUTTON -->
+        <button type="submit" class="submit-btn">Create Account — Request Access</button>
+      </form>
+    </main>
+
+    <aside class="side-logo">KEENAN &amp; GALENO</aside>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
